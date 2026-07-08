@@ -1,78 +1,75 @@
-<div align="center">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeaSMP | The Ultimate Ocean Adventure</title>
+    <style>
+        /* Smooth Scrolling and Reset */
+        html {
+            scroll-behavior: smooth;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
-# 🌊 SeaSMP
+        /* Color Palette (Deep Ocean Theme) */
+        :root {
+            --bg-dark: #0a1128;
+            --bg-light: #1c2541;
+            --accent-cyan: #00b4d8;
+            --accent-blue: #0077b6;
+            --text-light: #f1faee;
+            --text-dim: #90e0ef;
+        }
 
-### ⚓ Adventure • Survival • Community
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            overflow-x: hidden;
+        }
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=Welcome+to+SeaSMP;Survive.+Build.+Explore.;Join+the+Adventure!" />
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(10,17,40,0.6) 0%, rgba(10,17,40,1) 100%), 
+                        url('https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?auto=format&fit=crop&w=1920&q=80'); /* Replace with a cool Minecraft ocean screenshot if you have one! */
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+        }
 
-<p>
-  <img src="https://img.shields.io/badge/Minecraft-Java-3CB371?style=for-the-badge&logo=minecraft&logoColor=white">
-  <img src="https://img.shields.io/badge/Version-1.21+-00C8FF?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Online-brightgreen?style=for-the-badge">
-</p>
+        .hero h1 {
+            font-size: 4rem;
+            letter-spacing: 2px;
+            color: #fff;
+            text-shadow: 0 0 20px var(--accent-cyan);
+            animation: float 4s ease-in-out infinite;
+        }
 
----
+        .hero p {
+            font-size: 1.5rem;
+            color: var(--text-dim);
+            margin: 20px 0 40px 0;
+            max-width: 600px;
+        }
 
-## 🌍 Server Information
-
-**IP**
-```text
-seasmp.eu
-```
-
-**Version**
-```text
-1.21+
-```
-
-**Gamemode**
-```text
-Survival SMP
-```
-
----
-
-## ✨ Features
-
-🌊 Custom Ocean Adventure
-
-🏠 Land Claiming
-
-💰 Economy
-
-⚔️ PvP Arenas
-
-🛒 Player Shops
-
-🎉 Weekly Events
-
-👥 Friendly Community
-
----
-
-## 📊 Server Status
-
-```text
-🟢 Online
-TPS: 20.0
-Players: 0/100
-```
-
----
-
-## 🔗 Links
-
-🌐 Website: https://seasmp.eu
-
-💬 Discord: https://discord.gg/seasmp
-
-🗺️ Live Map: https://map.seasmp.eu
-
----
-
-# 🌊 See you on SeaSMP!
-
-*Forge your story. Build your empire. Rule the seas.*
-
-</div>
+        /* Smooth IP Button */
+        .ip-btn {
+            background: linear-gradient(45deg, var(--accent-blue), var(--accent-cyan));
+            color: #fff;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 180, 21
